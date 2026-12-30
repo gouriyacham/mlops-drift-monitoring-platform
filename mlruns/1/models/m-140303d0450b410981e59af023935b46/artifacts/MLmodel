@@ -1,0 +1,22 @@
+artifact_path: file:C:/Users/gouri/OneDrive/Desktop/mlops-drift-monitoring-platform/mlruns/1/models/m-140303d0450b410981e59af023935b46/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.12.10
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.5.0
+mlflow_version: 3.19.0
+model_id: m-140303d0450b410981e59af023935b46
+model_size_bytes: 157478
+model_uuid: m-140303d0450b410981e59af023935b46
+prompts: null
+run_id: 5a46d34ea57d4e6fa31fa9f53e9506a2
+utc_time_created: '2026-12-30 18:23:23.695928'
